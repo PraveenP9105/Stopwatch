@@ -1,0 +1,67 @@
+*{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#stopwatch{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    font-size: 30px;
+    color: white;
+}
+
+#buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    background-color: #6b6ef1;
+    color: white;    
+    padding: 10px 70px;
+    margin: 0 10px;
+    font-size: 25px;
+    cursor: pointer;
+    border-radius: 20px;
+
+}
+
+#stop{
+    background-color: red;
+}
+
+#reset{
+    background-color: #2b2b2b;
+    
+}
+
+#laps{
+    color: white;
+    background-color: white;
+}
+
+#laps {
+    width: 80%;
+    margin: auto;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#laps > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    padding: 10px 0;
+    border-bottom: 1px solid #444;
+}
+
+.lap-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #333;
+    font-size: 16px;
+}
